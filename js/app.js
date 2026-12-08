@@ -1,6 +1,3 @@
-// Nawab Social Hack - Main App
-// Developer: Nawab Zada Hacker☠️🦅
-
 const SERVICES = [
   { id: 'tiktok', name: 'TikTok Hack', icon: 'fab fa-tiktok', color: '#ff0050', desc: 'Free TikTok followers, likes, views & monetize unlock' },
   { id: 'facebook', name: 'Facebook Hack', icon: 'fab fa-facebook', color: '#1877f2', desc: 'Facebook account recovery & free boost tools' },
@@ -81,7 +78,6 @@ let userStatus = null;
 let followed = { 1: false, 2: false, 3: false };
 let catchesListener = null;
 
-// ========== LOCK SCREEN ==========
 (function initLock() {
   const unlocked = localStorage.getItem('nawab_unlocked');
   if (unlocked === '1') {
